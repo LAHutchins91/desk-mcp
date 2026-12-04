@@ -10,7 +10,7 @@ Sign in with your Desk account when the assistant opens OAuth. Do not paste an A
 
 ## Hosted server
 
-- MCP server URL: `https://desk-mcp-continuity2.vercel.app/mcp` (Streamable HTTP, OAuth sign-in)
+- MCP server URL: `https://rampart.ouroborosapps.com/mcp` (Streamable HTTP, OAuth sign-in)
 - Docs: https://ouroborosapps.com/docs/desk
 - Status: early access. Paste the URL into Claude, Cursor, Grok, or ChatGPT developer mode.
 - Registry name: `io.github.LAHutchins91/desk`
